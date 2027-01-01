@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b93547cb2d023e14aa22e705af57b92b, type: 3}
+  m_Name: Daylight_Medium
+  m_EditorClassIdentifier: Assembly-CSharp::Somania.Sky.DreambornSkyProfile
+  zenith: {r: 0.154, g: 0.519, b: 0.86, a: 1}
+  horizon: {r: 0.802, g: 0.876, b: 0.992, a: 1}
+  sunTint: {r: 1, g: 0.87, b: 0.668, a: 1}
+  cloudShade: {r: 0.6, g: 0.714, b: 0.89, a: 1}
+  mistTint: {r: 0.72, g: 0.8, b: 0.967, a: 1}
+  discRadius: 0.023
+  glow: 0.23
+  scattering: 0.18
+  altitude: {x: 59, y: 116, z: 214}
+  tileSize: {x: 312, y: 478, z: 715}
+  speed: {x: 1.32, y: 1.83, z: 2.36}
+  coverage: 0
+  penumbra: 0.265
+  mistSpeed: 0.49
+  mistDensity: 0.63
+  sampling: 1
+  shadowSize: 256
+  domain: {x: 0, y: -35, z: -10, w: 398}
+  mountain: {x: 27, y: 1.2, z: -61, w: 18}
+  valley: {x: -11, y: 1.1, z: -42, w: 22}
+  bridge: {x: 28, y: -4.6, z: 47, w: 25}
+  gate: {x: 48, y: -6.5, z: 73, w: 30}
+  cliffs: {x: -63, y: -4, z: 21, w: 28}

@@ -1,0 +1,163 @@
+{
+  "asset": "Crossroads UT05 v001",
+  "source": "Assets/_Somania/Scenes/Crossroads_UT04_CollisionTraversal_v001.unity",
+  "scene": "Assets/_Somania/Scenes/Crossroads_UT05_RuntimeOptimization_v001.unity",
+  "shaUT04": "af9d49edbd027df5967db16dc0ba11b6a23f99e2b39dcdd09f339eebb2574a99",
+  "cohortHash": "ea97f044c34b3b0cb284850b1b1cf9ee484f6406011a933064adb3ddbdb03a8c",
+  "cohortCount": 872,
+  "occlusionWindows": [
+    {
+      "owner": "CR_00495_North_Watershed",
+      "z": -46.8,
+      "minX": -55,
+      "maxX": 27.8,
+      "low": -0.25,
+      "high": 5.9,
+      "margin": 0.31,
+      "triangles": 236
+    },
+    {
+      "owner": "CR_00495_North_Watershed",
+      "z": -46.8,
+      "minX": -48,
+      "maxX": 27,
+      "low": -0.25,
+      "high": 9.8,
+      "margin": 0.31,
+      "triangles": 236
+    },
+    {
+      "owner": "CR_00495_North_Watershed",
+      "z": -46.8,
+      "minX": -45,
+      "maxX": 24.8,
+      "low": -0.25,
+      "high": 11.3,
+      "margin": 0.1854,
+      "triangles": 236
+    },
+    {
+      "owner": "CR_00495_North_Watershed",
+      "z": -46.8,
+      "minX": -15,
+      "maxX": 20,
+      "low": -0.25,
+      "high": 13.5,
+      "margin": 0.31,
+      "triangles": 236
+    },
+    {
+      "owner": "CR_00496_East_Spur",
+      "z": -61.33,
+      "minX": 0.6,
+      "maxX": 54,
+      "low": -0.25,
+      "high": 5.9,
+      "margin": 0.31,
+      "triangles": 152
+    },
+    {
+      "owner": "CR_00496_East_Spur",
+      "z": -61.33,
+      "minX": 1.3,
+      "maxX": 50,
+      "low": -0.25,
+      "high": 9.9,
+      "margin": 0.31,
+      "triangles": 152
+    },
+    {
+      "owner": "CR_00496_East_Spur",
+      "z": -61.33,
+      "minX": 1.7,
+      "maxX": 45,
+      "low": -0.25,
+      "high": 11.8,
+      "margin": 0.31,
+      "triangles": 152
+    },
+    {
+      "owner": "CR_00496_East_Spur",
+      "z": -61.33,
+      "minX": 6.5,
+      "maxX": 43,
+      "low": -0.25,
+      "high": 13.8,
+      "margin": 0.23507,
+      "triangles": 152
+    }
+  ],
+  "lodPairs": [
+    {
+      "source": "CR_00522_Fern_Garden_Rosette",
+      "target": "CR_00530_Fern_Garden_Rosette_001",
+      "mesh": "SM_CR_G0121_CR_Veg_Fern_Garden_Rosette",
+      "lite": "SM_CR_G0125_CR_Veg_Fern_Garden_Rosette_Lite",
+      "count": 551,
+      "aabb": [
+        -0.6672649383544922,
+        0.012274786829948425,
+        -0.6514794826507568,
+        0.703397274017334,
+        0.34846198558807373,
+        0.5875036716461182
+      ],
+      "attributes": "Position:Float32:3:0;Normal:Float32:3:0;Color:Float32:4:1;TexCoord0:Float32:2:2;TexCoord1:Float32:2:2",
+      "tris": [
+        1960,
+        480
+      ],
+      "meshGuidAndLocalId": "ba045da4ccf7da445b8c4412ad78ef94:-9217224845335075384",
+      "liteGuidAndLocalId": "6a976d7af2d8e2b4d8ac8e5935366633:6476437234844996060"
+    },
+    {
+      "source": "CR_00524_Grass_Meadow_Fan",
+      "target": "CR_01740_Z02_Grass_Meadow_Fan_124",
+      "mesh": "SM_CR_G0123_CR_Veg_Grass_Meadow_Fan",
+      "lite": "SM_CR_G0161_CR_Veg_Grass_Meadow_Fan_Lite",
+      "count": 789,
+      "aabb": [
+        -0.8349722027778625,
+        0.0,
+        -0.8551876544952393,
+        0.9074446558952332,
+        0.4998902380466461,
+        0.8190290927886963
+      ],
+      "attributes": "Position:Float32:3:0;Normal:Float32:3:0;Color:Float32:4:1;TexCoord0:Float32:2:2;TexCoord1:Float32:2:2",
+      "tris": [
+        864,
+        180
+      ],
+      "meshGuidAndLocalId": "6a976d7af2d8e2b4d8ac8e5935366633:4512701137236901505",
+      "liteGuidAndLocalId": "6a976d7af2d8e2b4d8ac8e5935366633:-2451263463782812414"
+    },
+    {
+      "source": "CR_00525_Fern_Woodland_Arch",
+      "target": "CR_00599_Fern_Woodland_Arch_009",
+      "mesh": "SM_CR_G0124_CR_Veg_Fern_Woodland_Arch",
+      "lite": "SM_CR_G0128_CR_Veg_Fern_Woodland_Arch_Lite",
+      "count": 372,
+      "aabb": [
+        -1.0295265913009644,
+        0.012802422046661377,
+        -0.7650231719017029,
+        1.0211213827133179,
+        0.5926499962806702,
+        0.8860810399055481
+      ],
+      "attributes": "Position:Float32:3:0;Normal:Float32:3:0;Color:Float32:4:1;TexCoord0:Float32:2:2;TexCoord1:Float32:2:2",
+      "tris": [
+        1960,
+        520
+      ],
+      "meshGuidAndLocalId": "6a976d7af2d8e2b4d8ac8e5935366633:3196633040148571456",
+      "liteGuidAndLocalId": "6a976d7af2d8e2b4d8ac8e5935366633:-3168245946088992818"
+    }
+  ],
+  "nearRange": 38,
+  "maxHeightFraction": 0.0075,
+  "hysteresis": 0.12,
+  "playerReleaseStaticCpuData": true,
+  "storage": "Runtime references and conservative cell bounds serialized on UT05 root. No additional player loads."
+}

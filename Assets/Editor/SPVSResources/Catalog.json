@@ -1,0 +1,37 @@
+{
+  "revision": "UT08-V02 v001",
+  "resolution": 1024,
+  "grid": 2,
+  "padding": 16,
+  "edgeAlphaCap": [
+    144,
+    172,
+    216
+  ],
+  "cutoff": 0.39,
+  "aniso": 4,
+  "shader": "58421bf4f4836924db298ac872e9bb49",
+  "windInclude": "898e29516f1bb144fab1e09c03bad3b0",
+  "families": [
+    {
+      "key": "Forest",
+      "windIndex": 0,
+      "bark": "9b64d36882cdedf4ba78e3f25746521a",
+      "canopyPath": "Assets/_Somania/Art/Crossroads/UT08V02_v001/Forest_Crown.mat",
+      "atlas": "a3d12f1b71075d0d9b4f674e37d1d410",
+      "atlasSha256": "6b762d4697f9e83dc24de8a4a6000e073005ecc942ae921e938c4cf62a01bc5d",
+      "referenceAtlas": "676e1f6d73241a740867091331a4740e",
+      "referenceCanopy": "1059d1301ad41384a95f36c39adc93d3"
+    },
+    {
+      "key": "Blossom",
+      "windIndex": 1,
+      "bark": "e80bed76e9b6601448e4db0695e28b16",
+      "canopyPath": "Assets/_Somania/Art/Crossroads/UT08V02_v001/Blossom_Crown.mat",
+      "atlas": "14bb9a8280555faca3e4c35ae9face3e",
+      "atlasSha256": "6c8e50f4c770fcc32db8cf127941ce4cba29c359c677c301287a8fb974341854",
+      "referenceAtlas": "cf179a9136409be498c73577308813a4",
+      "referenceCanopy": "84cf7cf24a57c404e9feeeeb96ba55ff"
+    }
+  ]
+}

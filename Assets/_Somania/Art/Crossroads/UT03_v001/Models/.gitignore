@@ -1,0 +1,2 @@
+# Local UT01 payload. Restore via SOMANIA_Map/Scripts/UT03/stage3.py restore before opening Unity. Keep GUID sidecars.
+*.glb

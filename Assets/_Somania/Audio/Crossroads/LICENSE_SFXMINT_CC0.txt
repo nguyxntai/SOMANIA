@@ -1,0 +1,62 @@
+SOMANIA — Crossroads Environmental Audio Sources & License Record
+================================================================
+
+Source: SFXMint (https://sfxmint.com/)
+License: CC0 1.0 Universal (Public Domain) — https://sfxmint.com/license
+Commercial Game Use: Permitted (Steam, itch.io, PC, commercial/personal), modification/remix/redistribution permitted, no attribution required.
+AI Disclosure Reminder: SFXMint public library sounds are AI-generated (Powered by Stability AI) or procedurally synthesized. Disclose AI-generated audio where required by store guidelines (Steam, itch.io): https://sfxmint.com/guides/steam-ai-disclosure-sound-effects
+
+Downloaded Files (2026-12-31, Free Daily Quota: 3/3 used, 0 remaining UTC day):
+-------------------------------------------------------------------------------
+1. AMB_CR_ValleyForest_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/ambience-forest-50
+   - Title: Deep Quiet Forest Ambience 50
+   - Duration: ~21.4 s (Prepared loop)
+   - Bytes: 3773842
+   - SHA-256: 125859F07B9DB5F8FC755CF4FA9E95949113A3D15A401498CA4C91DB1E1EBCB6
+   - Import Mode: Stereo (2D ambient bed), Streaming, Vorbis Q=0.70
+
+2. AMB_CR_MountainStream_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/water-stream-82
+   - Title: Small Waterfall Flowing Stream 82
+   - Duration: ~19.7 s (Prepared loop)
+   - Bytes: 3479094
+   - SHA-256: 802D19F839F6409FA61FF9B9957BD34E33C2E7795B42A7045900C32DD4A9DA50
+   - Import Mode: Force To Mono (3D spatial spline follower), Streaming, Vorbis Q=0.70
+
+3. AMB_CR_Z09SpacePortal_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/scifi-engine-hum-01
+   - Title: Scifi Engine Hum 01
+   - Duration: ~21.4 s (Prepared loop)
+   - Bytes: 3768162
+   - SHA-256: CAE48D436489DAAAF185F96474D47C3B18C3798A2CCF8BDBCC688DA7323F5A3B
+   - Import Mode: Force To Mono (3D spatial emitter), Streaming, Vorbis Q=0.70
+
+Pending Day-2 SFXMint Slots (empty AudioSources pre-wired in scene):
+- SFX_Slot_CourtyardFountain  (0.0, 1.2, 41.0)
+- SFX_Slot_Z05BlacksmithForge (59.2, 1.2, -8.4)
+- SFX_Slot_EchoShrineCrystal  (22.2, 3.1, 72.2)
+
+Downloaded Files — Day 2 (2027-01-01, Free Daily Quota: 3/3 used, 0 remaining UTC day):
+--------------------------------------------------------------------------------------
+4. AMB_CR_CourtyardFountain_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/fountain-water-splash
+   - Title: Fountain Water Splash (raw filename: sfxmint-growth-77f1ca8cdda2deb1e3630f46-part-1-v1.wav)
+   - Raw Bytes / Duration / SHA-256: 1411244 / 8.00 s / B5B68654565D1EAADB26B44EC2980B2AFD6255D4030CACF585415E1E1F7225E5
+   - Loop Prep: Silence trimmed + 1.50 s equal-power cosine crossfade -> 5.48 s seamless loop (peak 0.704)
+   - Processed SHA-256: C9200E77D89046280E883FD91CC130C5673D4B04CB2513E77507D2A571338CFB
+   - Import Mode: Force To Mono (3D spatial), CompressedInMemory, Vorbis Q=0.70
+
+5. AMB_CR_Z05ForgeHearth_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/ambience-fireplace-50
+   - Title: Steady Burning Fireplace Crackling 50
+   - Bytes / Duration / SHA-256: 3831378 / 21.72 s (Prepared loop, direct copy) / 56D949A8EF8BF9D426E91C993EBE835D9673EFCF583410C32BAAB157ACBB38F0
+   - Import Mode: Force To Mono (3D spatial), Streaming, Vorbis Q=0.70
+
+6. AMB_CR_EchoShrineAura_Loop_CC0.wav
+   - SFXMint URL: https://sfxmint.com/sounds/magic-wand-09
+   - Title: Sustained Aura Magic Wand 09
+   - Raw Bytes / Duration / SHA-256: 1612606 / 9.14 s / B8811C378E198B3410509ED014C892CD919947FCA821E596091CF7A89E94DE12
+   - Loop Prep: Silence trimmed + 1.50 s equal-power cosine crossfade -> 7.38 s seamless loop (peak 0.235)
+   - Processed SHA-256: 5956CD61050FA5A4164EE40176756F9329203471C47F4D6314FD170EF18BE372
+   - Import Mode: Force To Mono (3D spatial), CompressedInMemory, Vorbis Q=0.70
